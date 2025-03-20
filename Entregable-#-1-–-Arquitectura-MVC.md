@@ -43,7 +43,9 @@ El proyecto tendra las siguientes funcionalidades:
 # Diagrama de clases
 
 
+
 # Diagrama de arquitectura
+
 
 
 # Guia estilo de programación
