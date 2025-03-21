@@ -1,4 +1,4 @@
-# Logotipo
+# 1. Logotipo
 
 ## Logotipo con nombre
 ![Bomboclat Gaming](https://github.com/user-attachments/assets/9bb2dc61-7ec6-4aca-97d2-1daa8b1b3bdc)  
@@ -6,7 +6,7 @@
 ![Bomboclat Gaming (1)](https://github.com/user-attachments/assets/eb7cc209-9e48-4eb8-ba0b-2819f859669d)
 
 
-# Modelo Verbal Definitivo
+# 2. Modelo Verbal Definitivo
 
 ## Descripción General  
 Nuestra tienda es un sistema web desarrollado en Django para la venta de accesorios gamer. Este proyecto permite a los usuarios realizar compras de productos de manera sencilla y a los administradores gestionar los pedidos, el inventario de la tienda y el proceso de envíos.  
@@ -40,11 +40,13 @@ El proyecto tendra las siguientes funcionalidades:
 - **Control integral:** El manejo del sistema de envíos permite asegurar la correcta entrega de los productos y mejorar la experiencia del cliente.  
 
 
-# Diagrama de clases
+# 3. Diagrama de clases
+![Bomboclat Gmg](https://github.com/user-attachments/assets/01b2bcc0-5c5b-44d7-8464-b27687146c1e)
 
 
 
-# Diagrama de arquitectura
+# 4. Diagrama de arquitectura
+![arq](https://github.com/user-attachments/assets/5560f6b7-4047-417e-8239-0d4702cfb2a8)
 
 
 
